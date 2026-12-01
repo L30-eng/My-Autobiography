@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About me and my pixel world.">
+
+    <title>Fragments of My Life | About</title>
+
+    <!-- Google Fonts: Pixel / Retro Gaming -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Pixel Sky Clouds -->
+    <div class="background-decoration" aria-hidden="true">
+        <div class="pixel-cloud cloud-1"></div>
+        <div class="pixel-cloud cloud-2"></div>
+        <div class="pixel-cloud cloud-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="home.html" class="logo">
+            <span class="grass-icon" aria-hidden="true"></span>
+            Story of my life
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mainNav">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="journey.html">My Journey</a>
+            <a href="favorite.html">Favorites</a>
+            <a href="goals.html">Goals</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="about-page section-container">
+            <div class="about-top">
+                <span class="eyebrow">[ ABOUT ]</span>
+                <h1>ABOUT ME</h1>
+            </div>
+
+            <div class="about-layout">
+
+                <!-- Left Side Images (2 images) -->
+                <aside class="side-images left-side" aria-label="Side images left">
+                    <div class="side-img-box">
+                        <img src="img1.jpeg"
+                             alt="Side photo 1"
+                             onerror="this.style.display='none'">
+                        <div class="side-placeholder">
+                            <span>IMG 01</span>
+                            <small>about-1.jpeg</small>
+                        </div>
+                    </div>
+
+                    <div class="side-img-box">
+                        <img src="img2.jpeg"
+                             alt="Side photo 2"
+                             onerror="this.style.display='none'">
+                        <div class="side-placeholder">
+                            <span>IMG 02</span>
+                            <small>about-2.jpeg</small>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Center Plain About Content -->
+                <article class="about-plain-box">
+                    <h2>Leonhel</h2>
+                    <p>
+                        My name is Leonhel C. Presno, and I come from Pangi, Ipil, Zamboanga Sibugay. I am currently studying at Zamboanga Peninsula Polytechnic State University (ZPPSU), where I am pursuing a Bachelor of Technology and Livelihood Education, major in Information and Communication Technology.
+                    </p>
+                    <p>
+                        I consider myself a cheerful, friendly, and outgoing person. I enjoy making people laugh and spending time with people who make ordinary days more memorable. I believe that even the simplest moments can become meaningful memories.
+                    </p>
+                    <p>
+                        As a student, I understand that I still have a lot to learn, especially in the field of technology. I am always willing to improve myself, gain new knowledge, and explore opportunities that will help me grow both personally and academically.
+                    </p>
+                </article>
+
+                <!-- Right Side Image (1 image = 3 images total on the sides) -->
+                <aside class="side-images right-side" aria-label="Side image right">
+                    <div class="side-img-box">
+                        <img src="img3.jpeg"
+                             alt="Side photo 3"
+                             onerror="this.style.display='none'">
+                        <div class="side-placeholder">
+                            <span>IMG 03</span>
+                            <small>about-3.jpeg</small>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <div class="grass-divider" aria-hidden="true"></div>
+    <footer class="site-footer">
+        <p>© 2026 Story of me</p>
+        <p>CRAFTED By Leonhel Presno</p>
+    </footer>
+
+</body>
+</html>

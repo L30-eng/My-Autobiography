@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Favorites - Items stored in my pixel world chest.">
+
+    <title>Fragments of My Life | Favorites</title>
+
+    <!-- Google Fonts: Pixel / Retro Gaming -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Pixel Sky Clouds -->
+    <div class="background-decoration" aria-hidden="true">
+        <div class="pixel-cloud cloud-1"></div>
+        <div class="pixel-cloud cloud-2"></div>
+        <div class="pixel-cloud cloud-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="home.html" class="logo">
+            <span class="grass-icon" aria-hidden="true"></span>
+            Story of my life
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mainNav">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="journey.html">My Journey</a>
+            <a href="favorite_2.html" class="active">Favorites</a>
+            <a href="goals.html">Goals</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="fav-page section-container">
+            <div class="fav-header">
+                <span class="eyebrow">[ FAVORITES ]</span>
+                <h1>MY FAVORITES</h1>
+                <p class="fav-sub">
+                    Things I keep coming back to—stored safely like rare items in a chest.
+                </p>
+            </div>
+
+            <!-- Minecraft Chest Container -->
+            <div class="chest-box">
+                <div class="chest-title-bar">CHEST // SAVED ITEMS</div>
+
+                <div class="fav-grid">
+
+                    <!-- Slot 1: Video -->
+                    <article class="fav-slot">
+                        <div class="fav-img-wrap">
+                            <video autoplay muted loop playsinline poster="coc.jpg">
+                                <source src="Coc.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <span class="fav-category">GAMES</span>
+                        <h2>Classic &amp; Strategy Games</h2>
+                        <p>
+                            Games that test timing, focus, and strategy—from
+                            sandbox builds to late-night matches with friends.
+                        </p>
+                    </article>
+
+                    <!-- Slot 2: Video -->
+                    <article class="fav-slot">
+                        <div class="fav-img-wrap">
+                            <video autoplay muted loop playsinline poster="cofee.jpg">
+                                <source src="Coofeee.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <span class="fav-category">FOOD &amp; COFFEE</span>
+                        <h2>Comfort Meals &amp; Coffee</h2>
+                        <p>
+                            Warm coffee on quiet days, savory comfort dishes,
+                            and simple meals that hit right after a long day.
+                        </p>
+                    </article>
+
+                    <!-- Slot 3: Video -->
+                    <article class="fav-slot">
+                        <div class="fav-img-wrap">
+                            <video autoplay muted loop playsinline poster="singign.jpg">
+                                <source src="Singing.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <span class="fav-category">MUSIC &amp; HOBBIES</span>
+                        <h2>Guitar &amp; Singing</h2>
+                        <p>
+                            Playing guitar chords, sketching ideas, and listening
+                            to tracks that match whatever mood I'm in.
+                        </p>
+                    </article>
+
+                    <!-- Slot 4: Video -->
+                    <article class="fav-slot">
+                        <div class="fav-img-wrap">
+                            <video autoplay muted loop playsinline poster="raining.jpg">
+                                <source src="Raining .mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <span class="fav-category">PLACES &amp; VIBE</span>
+                        <h2>Quiet Trails &amp; Rainy Days</h2>
+                        <p>
+                            Peaceful outdoor spots, wide views, cool breeze,
+                            and calm rainy afternoons indoors.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="grass-divider" aria-hidden="true"></div>
+    <footer class="site-footer">
+        <p>© 2026 Story of me</p>
+        <p>CRAFTED By Leonhel Presno</p>
+    </footer>
+
+</body>
+</html>

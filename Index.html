@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A nostalgic pixel world and digital archive of memories, dreams, and stories.">
+
+    <title>Fragments of My Life | Home</title>
+
+    <!-- Google Fonts: Pixel / Retro Gaming -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Pixel Sky Clouds -->
+    <div class="background-decoration" aria-hidden="true">
+        <div class="pixel-cloud cloud-1"></div>
+        <div class="pixel-cloud cloud-2"></div>
+        <div class="pixel-cloud cloud-3"></div>
+    </div>
+
+    <!-- World Spawn / Cloud-to-Ground Intro Overlay -->
+<div class="world-intro-overlay" id="worldIntro">
+    <video id="introVideo" playsinline preload="auto" poster="minecraft.avif">
+        <source src="falling.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Start Screen bago pindutin -->
+    <div class="intro-prompt" id="introPrompt">
+        <span class="eyebrow">▶ WORLD SEED: LEONHEL_2006</span>
+        <h2>READY TO SPAWN?</h2>
+        <button type="button" class="btn btn-primary" id="startWorldBtn">
+            ENTER WORLD ►
+        </button>
+    </div>
+
+    <!-- Skip Button habang nagpe-play -->
+    <button type="button" class="btn btn-outline skip-intro-btn" id="skipIntroBtn">
+        SKIP ►►
+    </button>
+</div>
+
+    <!-- Header (Hotbar / Menu Bar Style) -->
+    <header class="site-header">
+        <a href="home.html" class="logo">
+            <span class="grass-icon" aria-hidden="true"></span>
+             Story of my life
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mainNav">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="journey.html">My Journey</a>
+            <a href="favorite.html">Favorites</a>
+            <a href="goals.html">Goals</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero section-container">
+
+            <div class="hero-content">
+                <span class="eyebrow">
+                    ▶ WORLD SEED: LEONHEL_2006
+                </span>
+
+                <h1>
+                    Welcome to my
+                    <span>pixel world.</span>
+                </h1>
+
+                <p class="hero-description">
+                    A block-by-block collection of memories, adventures,
+                    milestones, and stories that shaped who I am.
+                    More than just a website—it's my save file.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn btn-primary">
+                        Get to know me ►
+                    </a>
+
+                    <a href="journey.html" class="btn btn-outline">
+                        Explore my story
+                    </a>
+                </div>
+
+                <p class="handwritten hero-note">
+                    "Every memory has a story to tell."
+                </p>
+            </div>
+
+            <div class="hero-visual">
+                <div class="photo-frame hero-photo">
+                    <div class="frame-corner tl"></div>
+                    <div class="frame-corner tr"></div>
+                    <div class="frame-corner bl"></div>
+                    <div class="frame-corner br"></div>
+
+                    <img src="leo.jpeg"
+                         alt="A personal portrait"
+                         onerror="this.style.display='none'">
+
+                    <div class="photo-placeholder">
+                        <span>[ NO SKIN LOADED ]</span>
+                        <small>place leo.jpeg here</small>
+                    </div>
+
+                    <span class="photo-caption">
+                        LEONHEL
+                    </span>
+                </div>
+
+                <div class="sticker sticker-xp">LVL 20</div>
+                <div class="sticker sticker-label">
+                    EST. MY STORY
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Quote (Obsidian / Nether Portal / Bedrock Plaque Style) -->
+        <section class="quote-section section-container">
+            <div class="quote-card">
+                <span class="quote-mark">“</span>
+
+                <blockquote>
+                    I am still a work in progress,
+                    and that's the best part of building.
+                </blockquote>
+
+                <span class="quote-author">
+                    —  MY JOURNEY
+                </span>
+            </div>
+        </section>
+
+        <!-- Closing -->
+        <section class="closing-note section-container">
+            <p class="handwritten">
+                Thanks for visiting my world. Don't forget to save your progress!
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Ground / Grass & Dirt Block Footer -->
+    <div class="grass-divider" aria-hidden="true"></div>
+    <footer class="site-footer">
+        <p>© 2026 Story of me</p>
+        <p>CRAFTED By Leonhel Presno</p>
+    </footer>
+
+    <script> document.addEventListener("DOMContentLoaded", () => {
+    const introOverlay = document.getElementById("worldIntro");
+    const introVideo = document.getElementById("introVideo");
+    const introPrompt = document.getElementById("introPrompt");
+    const startBtn = document.getElementById("startWorldBtn");
+    const skipBtn = document.getElementById("skipIntroBtn");
+
+    if (!introOverlay || !introVideo || !startBtn) return;
+
+    // Optional: I-play lang once per session para hindi paulit-ulit tuwing babalik sa Home
+    if (sessionStorage.getItem("worldEntered") === "true") {
+        introOverlay.remove();
+        return;
+    }
+
+    document.body.classList.add("intro-locked");
+
+    const finishIntro = () => {
+        sessionStorage.setItem("worldEntered", "true");
+        introOverlay.classList.add("fade-out");
+        document.body.classList.remove("intro-locked");
+
+        setTimeout(() => {
+            introVideo.pause();
+            introOverlay.remove();
+        }, 850);
+    };
+
+    startBtn.addEventListener("click", () => {
+        introPrompt.classList.add("hidden");
+        introVideo.play().catch(() => {
+            // Fallback kung sakaling hindi ma-load ang video
+            finishIntro();
+        });
+    });
+
+    // Kapag natapos na ang pagbagsak mula ulap papuntang ground
+    introVideo.addEventListener("ended", finishIntro);
+
+    // Kapag pinindot ang SKIP button
+    if (skipBtn) {
+        skipBtn.addEventListener("click", finishIntro);
+    }
+}); </script>
+
+</body>
+</html>

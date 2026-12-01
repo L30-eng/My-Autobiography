@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Journey - Milestones and checkpoints in my pixel world.">
+
+    <title>My Journey</title>
+
+    <!-- Google Fonts: Pixel / Retro Gaming -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Pixel Sky Clouds -->
+    <div class="background-decoration" aria-hidden="true">
+        <div class="pixel-cloud cloud-1"></div>
+        <div class="pixel-cloud cloud-2"></div>
+        <div class="pixel-cloud cloud-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="home.html" class="logo">
+            <span class="grass-icon" aria-hidden="true"></span>
+             Story of my life
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mainNav">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="journey.html" class="active">My Journey</a>
+            <a href="favorite.html">Favorites</a>
+            <a href="goals.html">Goals</a>
+            
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="journey-page section-container">
+            <div class="journey-header">
+                <span class="eyebrow">[ JOURNEY ]</span>
+                <h1>MY JOURNEY</h1>
+                <p class="journey-sub">
+                    Every block placed, every level cleared—here is how my story progressed.
+                </p>
+            </div>
+
+            <!-- Timeline / Checkpoint Path -->
+            <div class="timeline-track">
+
+                <!-- Checkpoint 1 -->
+                <article class="checkpoint-item">
+                    <div class="checkpoint-marker">01</div>
+                    <div class="checkpoint-card">
+                        <div class="checkpoint-text">
+                            <span class="checkpoint-tag"> EARLY YEARS</span>
+                            <h2>Where It All Started</h2>
+                            <p>
+                                Growing up curious about how things work, spending time
+                                sketching, playing classic games, and learning the basics
+                                of hard work and humility at home.
+                            </p>
+                        </div>
+                        <div class="checkpoint-img">
+                            <img src="2.jpg"
+                                 alt="Early memories"
+                                 onerror="this.style.display='none'">
+                            <div class="cp-placeholder">
+                                <span>STAGE 01</span>
+                                <small>journey-1.jpeg</small>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Checkpoint 2 -->
+                <article class="checkpoint-item">
+                    <div class="checkpoint-marker">02</div>
+                    <div class="checkpoint-card">
+                        <div class="checkpoint-text">
+                            <span class="checkpoint-tag"> HIGH SCHOOL DAYS</span>
+                            <h2> Stepping Up</h2>
+                            <p>
+                                Being in the STEM strand pushed me to step up and take my studies more seriously. Those years taught me patience, dealing with challenges, and building real friendships along the way.
+                            </p>
+                        </div>
+                        <div class="checkpoint-img">
+                            <img src="3.jpg"
+                                 alt="School days"
+                                 onerror="this.style.display='none'">
+                            <div class="cp-placeholder">
+                                <span>STAGE 02</span>
+                                <small>journey-2.jpeg</small>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Checkpoint 3 -->
+                <article class="checkpoint-item">
+                    <div class="checkpoint-marker">03</div>
+                    <div class="checkpoint-card">
+                        <div class="checkpoint-text">
+                            <span class="checkpoint-tag">CURRENT QUEST // COLLEGE &amp; CODING</span>
+                            <h2>Building Skills for the Future</h2>
+                            <p>
+                                Pursuing education and ICT, writing HTML, CSS, and JavaScript,
+                                and working on projects step-by-step toward becoming both
+                                an educator and a developer.
+                            </p>
+                        </div>
+                        <div class="checkpoint-img">
+                            <img src="1.jpeg"
+                                 alt="College and coding"
+                                 onerror="this.style.display='none'">
+                            <div class="cp-placeholder">
+                                <span>STAGE 03</span>
+                                <small>journey-3.jpeg</small>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <div class="grass-divider" aria-hidden="true"></div>
+    <footer class="site-footer">
+        <p>© 2026 Story of me</p>
+        <p>CRAFTED By Leonhel Presno</p>
+    </footer>
+
+</body>
+</html>
